@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-springbok: #006400; /* Springbok Green */
+  --color-protea: #FFD700;    /* Protea Gold / Yellow */
+  --color-asphalt: #2D2D2D;   /* High contrast dark */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #F8F9FA;
+  color: var(--color-asphalt);
+}
+
+.btn-primary {
+  @apply bg-springbok text-white px-6 py-3 rounded-xl font-bold hover:opacity-90 transition-all;
+}
+
+.btn-secondary {
+  @apply bg-protea text-asphalt px-6 py-3 rounded-xl font-bold hover:opacity-90 transition-all;
+}
+
+.card {
+  @apply bg-white p-6 rounded-2xl shadow-sm border border-black/5;
+}

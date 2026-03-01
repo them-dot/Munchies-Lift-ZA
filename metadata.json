@@ -1,0 +1,5 @@
+{
+  "name": "Munchies Lift ZA",
+  "description": "Giving your food a lift home. A localized food delivery app for South Africans with loadshedding integration and commute-based earnings.",
+  "requestFramePermissions": ["geolocation"]
+}
